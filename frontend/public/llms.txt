@@ -1,0 +1,35 @@
+# PowerCut
+
+> PowerCut is an independent, community-driven platform for reporting, checking, and tracking electricity power outages across India by PIN code and region.
+
+PowerCut helps users check whether a power cut is likely in their area, report outages, follow community reports, and find restoration updates. The platform covers states, districts, PIN codes, and locality-level outage information.
+
+## Main Pages
+
+- [Home](https://www.powercut.info/): Live outage tracker, nearby reports, region browsing, and frequently asked questions.
+- [Search](https://www.powercut.info/search): Search for outage information by area or PIN code.
+- [Check by PIN code](https://www.powercut.info/pincode): Look up power outage status and area information for an Indian PIN code.
+- [States](https://www.powercut.info/states): Browse outage coverage and locations organized by state.
+- [Coverage](https://www.powercut.info/coverage): View PowerCut's coverage across India.
+- [Report an outage](https://www.powercut.info/report): Submit a community power outage report.
+- [Track a report](https://www.powercut.info/track): Track the status of a submitted report.
+- [Outage statistics](https://www.powercut.info/stats): View outage activity and community reporting trends.
+- [How it works](https://www.powercut.info/how-it-works): Learn how reporting and tracking work.
+- [FAQ](https://www.powercut.info/faq): Answers to common questions about power cuts and outage reports.
+- [About contact](https://www.powercut.info/contact): Contact PowerCut or find support information.
+
+## Location Pages
+
+- [State pages](https://www.powercut.info/states): District and locality coverage for individual Indian states.
+- [District pages](https://www.powercut.info/district): Outage information organized by district.
+- [PIN code pages](https://www.powercut.info/pincode): Local outage reports and nearby PIN code information.
+
+## Policies
+
+- [Privacy Policy](https://www.powercut.info/privacy): How PowerCut handles personal data.
+- [Terms](https://www.powercut.info/terms): Terms of use for the PowerCut website.
+- [Maintenance](https://www.powercut.info/maintenance): Planned maintenance and service status information.
+
+## Discovery
+
+- [Sitemap](https://www.powercut.info/sitemap.xml): Machine-readable index of public PowerCut pages.
